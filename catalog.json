@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {
+      "id": "gpt-paint",
+      "name": "GPT Paint",
+      "description": "Offline raster painting and 2D animation with editable layers, objects and rigs.",
+      "repository": "https://github.com/Minuteandone/GPT-paint",
+      "current_kit": "https://github.com/Minuteandone/GPT-paint/raw/refs/heads/main/downloads/GPT-paint-chat-kit.zip",
+      "tested_revision": "bd716c3585453597e2f7c6677cbec4fcde5993ce",
+      "tested_kit": "https://github.com/Minuteandone/GPT-paint/raw/bd716c3585453597e2f7c6677cbec4fcde5993ce/downloads/GPT-paint-chat-kit.zip",
+      "runtime": "Python 3.9+",
+      "required_packages": [],
+      "optional_packages": ["Pillow", "NumPy"],
+      "project_extensions": [".gpaint"],
+      "core_imports": ["PNG"],
+      "core_exports": ["PNG", "GIF", "APNG"],
+      "agent_guide": "https://github.com/Minuteandone/GPT-paint/blob/main/AGENTS.md",
+      "offline_check": "python3 -S -m unittest -v"
+    }
+  ]
+}
