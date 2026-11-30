@@ -11,11 +11,52 @@
       "tested_kit": "https://github.com/Minuteandone/GPT-paint/raw/bd716c3585453597e2f7c6677cbec4fcde5993ce/downloads/GPT-paint-chat-kit.zip",
       "runtime": "Python 3.9+",
       "required_packages": [],
-      "optional_packages": ["Pillow", "NumPy"],
-      "project_extensions": [".gpaint"],
-      "core_imports": ["PNG"],
-      "core_exports": ["PNG", "GIF", "APNG"],
+      "optional_packages": [
+        "Pillow",
+        "NumPy"
+      ],
+      "project_extensions": [
+        ".gpaint"
+      ],
+      "core_imports": [
+        "PNG"
+      ],
+      "core_exports": [
+        "PNG",
+        "GIF",
+        "APNG"
+      ],
       "agent_guide": "https://github.com/Minuteandone/GPT-paint/blob/main/AGENTS.md",
+      "offline_check": "python3 -S -m unittest -v"
+    },
+    {
+      "id": "gpt-studio",
+      "name": "GPT Studio",
+      "description": "Offline music composition, synthesis, sampling, mixing and audio inspection.",
+      "repository": "https://github.com/Minuteandone/GPT-studio",
+      "current_kit": "https://github.com/Minuteandone/GPT-studio/raw/refs/heads/main/downloads/GPT-studio-chat-kit.zip",
+      "tested_revision": "9fdd8acfb3e4dc0b3c840fef4898f600c11b327d",
+      "tested_kit": "https://github.com/Minuteandone/GPT-studio/raw/9fdd8acfb3e4dc0b3c840fef4898f600c11b327d/downloads/GPT-studio-chat-kit.zip",
+      "runtime": "Python 3.9+",
+      "required_packages": [],
+      "optional_packages": [
+        "NumPy",
+        "SoundFile"
+      ],
+      "project_extensions": [
+        ".gstudio"
+      ],
+      "core_imports": [
+        "PCM WAV",
+        "Standard MIDI Files (PPQ formats 0/1)"
+      ],
+      "core_exports": [
+        "PCM WAV",
+        "MIDI",
+        "PNG",
+        "JSON timing and analysis"
+      ],
+      "agent_guide": "https://github.com/Minuteandone/GPT-studio/blob/main/AGENTS.md",
       "offline_check": "python3 -S -m unittest -v"
     }
   ]

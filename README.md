@@ -10,11 +10,20 @@ GPT Creative is a family of creative tools built for ordinary ChatGPT conversati
 
 The kit includes the editor and examples. After upload, the core runs offline with Python 3.9+ and its standard library. Keep the editable project with your output so another conversation can resume the work.
 
+## Make music with GPT Studio
+
+[Download the GPT Studio chat kit](https://github.com/Minuteandone/GPT-studio/raw/refs/heads/main/downloads/GPT-studio-chat-kit.zip) and attach it to a chat with Python enabled. Try this:
+
+> Open examples/lily-relay.gstudio. Show me the arrangement and make the second note of the Answer pattern louder. Export the revised WAV and editable project, and tell me which stems changed.
+
+Studio can export beat, section and marker times in seconds for animating along with the music.
+
 ## Tool catalog
 
 | Tool | What you can make | Editable project | Sharing formats |
 | --- | --- | --- | --- |
 | [GPT Paint](https://github.com/Minuteandone/GPT-paint) | Layered raster illustrations, sprites, and rigged 2D animations | `.gpaint` | PNG, GIF, APNG, PNG sprite sheets |
+| [GPT Studio](https://github.com/Minuteandone/GPT-studio) | Music, synthesized instruments, sample edits, and stereo mixes | `.gstudio` | WAV, MIDI, stems, PNG inspection charts, JSON timing maps |
 
 The [machine-readable catalog](catalog.json) includes a pinned, reproducible kit and the current download for each tool. The implementation, releases, examples, and issue tracker live in the linked tool repository.
 
