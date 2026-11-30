@@ -35,8 +35,8 @@
       "description": "Offline music composition, synthesis, sampling, mixing and audio inspection.",
       "repository": "https://github.com/Minuteandone/GPT-studio",
       "current_kit": "https://github.com/Minuteandone/GPT-studio/raw/refs/heads/main/downloads/GPT-studio-chat-kit.zip",
-      "tested_revision": "9fdd8acfb3e4dc0b3c840fef4898f600c11b327d",
-      "tested_kit": "https://github.com/Minuteandone/GPT-studio/raw/9fdd8acfb3e4dc0b3c840fef4898f600c11b327d/downloads/GPT-studio-chat-kit.zip",
+      "tested_revision": "a94a5956139acc24ada16d10fe2fcffea0161d64",
+      "tested_kit": "https://github.com/Minuteandone/GPT-studio/raw/a94a5956139acc24ada16d10fe2fcffea0161d64/downloads/GPT-studio-chat-kit.zip",
       "runtime": "Python 3.9+",
       "required_packages": [],
       "optional_packages": [
